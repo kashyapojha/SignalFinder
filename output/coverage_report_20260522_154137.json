@@ -1,0 +1,78 @@
+{
+  "location": "Mumbai, Mumbai Suburban District, Maharashtra, 400051, India",
+  "coordinates": {
+    "lat": 19.054999,
+    "lon": 72.8692035
+  },
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "timestamp": "2026-05-22 15:41:37",
+  "mobile": [
+    {
+      "operator": "Jio",
+      "coverage": "Strong",
+      "generation": "4G/5G",
+      "area_type": "Urban",
+      "state": "Maharashtra"
+    },
+    {
+      "operator": "Airtel",
+      "coverage": "Strong",
+      "generation": "4G/5G",
+      "area_type": "Urban",
+      "state": "Maharashtra"
+    },
+    {
+      "operator": "Vi",
+      "coverage": "Moderate",
+      "generation": "4G",
+      "area_type": "Urban",
+      "state": "Maharashtra"
+    },
+    {
+      "operator": "BSNL",
+      "coverage": "Moderate",
+      "generation": "3G/4G",
+      "area_type": "Urban",
+      "state": "Maharashtra"
+    }
+  ],
+  "broadband": [
+    {
+      "name": "Jio Fiber",
+      "availability": "High",
+      "speed": "Up to 1 Gbps",
+      "type": "Fiber"
+    },
+    {
+      "name": "Airtel Xstream",
+      "availability": "High",
+      "speed": "Up to 1 Gbps",
+      "type": "Fiber"
+    },
+    {
+      "name": "ACT Fibernet",
+      "availability": "Medium",
+      "speed": "Up to 1 Gbps",
+      "type": "Fiber"
+    },
+    {
+      "name": "BSNL Broadband",
+      "availability": "Medium",
+      "speed": "Up to 100 Mbps",
+      "type": "Fiber/DSL"
+    },
+    {
+      "name": "Hathway",
+      "availability": "Medium",
+      "speed": "Up to 300 Mbps",
+      "type": "Cable"
+    },
+    {
+      "name": "Tikona",
+      "availability": "Low",
+      "speed": "Up to 100 Mbps",
+      "type": "Wireless"
+    }
+  ]
+}
